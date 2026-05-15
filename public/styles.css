@@ -7,13 +7,13 @@
    green and purple". */
 
 :root {
-  --bg:           #0a0a0a;   /* page background */
-  --surface:      #161616;   /* AI bubble + input box */
-  --border:       #2a2a2a;   /* subtle dividers */
-  --text:         #ededed;   /* main text */
-  --text-muted:   #8a8a8a;   /* subtitles, hints */
-  --accent:       #3b82f6;   /* user bubble + send button */
-  --accent-hover: #2563eb;
+  --bg:           radial-gradient(circle at top right, #8b5cf6 0%, #3b0764 45%, #120525 100%);
+  --surface:      #2d1d5e;   /* AI bubble + input box */
+  --border:       #482e8b;   /* subtle dividers */
+  --text:         #f4f0ff;   /* main text */
+  --text-muted:   #c4b7ff;   /* subtitles, hints */
+  --accent:       #a855f7;   /* user bubble + send button */
+  --accent-hover: #9333ea;
   --user-bubble:  var(--accent);
   --ai-bubble:    var(--surface);
 
@@ -135,7 +135,6 @@ body {
   padding-top: 12px;
   border-top: 1px solid var(--border);
 }
-
 .composer-input {
   flex: 1;
   padding: 12px 14px;
